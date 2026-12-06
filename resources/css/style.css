@@ -25,6 +25,10 @@ img {
 
 /*-------- Navbar --------*/
 
+.navbar-dark .navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 1);
+}
+
 .navbar .nav-link {
     font-size: 120%;
     background-color: #04021c;
